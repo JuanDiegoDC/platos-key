@@ -68,6 +68,7 @@ We are grateful to everyone who has explored and built on these results, and wou
 - **[The Platonic Representation Hypothesis has been Validated](https://andrewtrask.substack.com/p/the-platonic-representation-hypothesis)** (Trask): Examines implications of Plato's Key for training and distillation economics, AI safety, and intellectual property.
 - **[Latent Communication Is Not Communication](https://www.lesswrong.com/posts/axLNrhyh5PjfNsz4y/latent-communication-is-not-communication)** (Palnitkar): Examines what counts as communication when frozen models exchange hidden states.
 - **[The Plato's Key File](https://platoskey.novcog.us.com/)** (Novel Cognition): Walks through the experiments, controls, dark memories, and prior art in eight parts.
+- **[Read Late, Write Early: Why Geometric Similarity Misses Where One LLM Can Use Another's Representations](https://github.com/JuanDiegoDC/platos_key/blob/master/paper/read_late_write_early.pdf)** (Donneys): Shows across 24 directed pairs of 7–9B base models, in three preregistered studies, that keys transfer best read late in the donor and written early in the recipient, which a symmetric similarity score cannot locate ([code](https://github.com/JuanDiegoDC/platos_key)).
 
 **Code & Demos**
 - **[The Jung–Plato Lattice](https://syn-ack.ai/posts/the-jung-plato-lattice)** (SynACK): Aligns five model families into a single 256-D consensus frame via Generalized Procrustes Analysis ([code](https://github.com/syn-ack-ai/jung-plato-lattice), [DOI](https://doi.org/10.5281/zenodo.24572076)).
